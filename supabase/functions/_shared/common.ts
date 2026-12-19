@@ -21,6 +21,8 @@ export function corsHeaders(req: Request) {
     .filter(Boolean);
   const defaults = [
     Deno.env.get("FRONTEND_URL") || "",
+    "https://whiteimpact.org",
+    "https://www.whiteimpact.org",
     "https://white-impact-frontend.vercel.app",
     "http://localhost:5500",
     "http://127.0.0.1:5500",

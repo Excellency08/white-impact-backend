@@ -24,3 +24,5 @@ $$;
 
 CREATE INDEX IF NOT EXISTS idx_team_members_type_active_order
   ON public.team_members (member_type, is_active, display_order, id);
+
+NOTIFY pgrst, 'reload schema';

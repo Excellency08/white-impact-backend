@@ -8,7 +8,8 @@
       "dependencies": [
         "npm:@supabase/supabase-js@^2.116.0",
         "npm:dotenv@^16.4.5",
-        "npm:pg@^8.12.0"
+        "npm:pg@^8.12.0",
+        "npm:supabase@^3.7.0"
       ]
     }
   }

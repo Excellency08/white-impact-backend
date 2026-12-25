@@ -23,6 +23,7 @@ Prepared functions:
 - `analytics-events`
 - `donation-receipt-access`
 - `donation-submit`
+- `donation-transfer-notify`
 - `donation-receipt-submit`
 - `donation-approve`
 
@@ -36,3 +37,7 @@ workflows. They preserve bank transfer details, private receipt Storage, role
 checks, audit logging, and optional email delivery without exposing secrets to
 the browser. The former Express donation routes are retired; historical local
 receipt files remain available only as rollback data.
+
+After a donor reports a bank transfer, `donation-transfer-notify` verifies the
+donation reference and email before notifying staff. Repeated notifications
+after a successful email are treated as already sent.

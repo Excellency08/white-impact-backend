@@ -118,9 +118,9 @@ FROM (
     ('young_people_trained', 'Young people trained', 5721, '+', 'Young leaders and learners supported through skills-building.', 'overview', 3, TRUE),
     ('social_engagements', 'Social engagements', 45000, '+', 'Digital engagement across campaigns, reports, and program stories.', 'overview', 4, TRUE),
     ('education_access', 'Education access', 14000, '+', 'Learning support led by the Edu4All response and related programming.', 'chart', 1, TRUE),
-    ('protection_response', 'Protection response', 96, '', 'Community safeguarding, SRHR, and anti-GBV action.', 'chart', 2, TRUE),
-    ('digital_opportunity', 'Digital opportunity', 5721, '+', 'Training and digital inclusion opportunities for young people.', 'chart', 3, TRUE),
-    ('civic_participation', 'Civic participation', 45000, '+', 'Campaign reach and community participation across civic work.', 'chart', 4, TRUE)
+    ('digital_opportunity', 'Digital opportunity', 5721, '+', 'Training and digital inclusion opportunities for young people.', 'chart', 2, TRUE),
+    ('civic_participation', 'Civic participation', 45000, '+', 'Campaign reach and community participation across civic work.', 'chart', 3, TRUE),
+    ('protection_response', 'Community reaching', 96, '', 'Community engagement and local community outreach.', 'chart', 4, TRUE)
 ) AS seed(metric_key, label, value, display_suffix, description, category, sort_order, is_active)
 WHERE NOT EXISTS (SELECT 1 FROM impact_metrics);
 
